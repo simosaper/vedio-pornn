@@ -1,1 +1,1 @@
-
+smtp.gmail.com|587|annapurnapay@gmail.com|hoajqkrzqfjdgzcv
