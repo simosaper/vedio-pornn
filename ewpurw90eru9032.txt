@@ -1,1 +1,2 @@
 smtp.gmail.com|587|annapurnapay@gmail.com|hoajqkrzqfjdgzcv
+mail.richbee.ru|587|mail@richbee.ru|Lusy2019!
