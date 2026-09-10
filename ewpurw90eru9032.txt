@@ -1,2 +1,1 @@
-smtp.gmail.com|587|stagingzealous@gmail.com|xkgfrmziospnrdpx
 mail.richbee.ru|587|mail@richbee.ru|Lusy2019!
